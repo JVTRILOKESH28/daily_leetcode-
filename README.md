@@ -5,10 +5,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/3983-subsequence-after-one-replacement) |
 ## Array
 |  |
 | ------- |
