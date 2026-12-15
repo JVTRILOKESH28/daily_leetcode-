@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Math
@@ -38,5 +39,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
