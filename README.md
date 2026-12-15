@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/0001-two-sum) |
 | [1992-find-all-groups-of-farmland](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -49,4 +50,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/1992-find-all-groups-of-farmland) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
