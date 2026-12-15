@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/0015-3sum) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [3884-first-matching-character-from-both-ends](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/3983-subsequence-after-one-replacement) |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/0015-3sum) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1992-find-all-groups-of-farmland](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -33,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/0015-3sum) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
 |  |
