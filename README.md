@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2053-kth-distinct-string-in-an-array](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/3983-subsequence-after-one-replacement) |
 ## Array
 |  |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -86,4 +88,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/2053-kth-distinct-string-in-an-array) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/JVTRILOKESH28/daily_leetcode-/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
